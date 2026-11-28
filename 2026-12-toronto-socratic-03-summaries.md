@@ -82,33 +82,33 @@ Short AI-generated summaries of each topic on the [Socratic 003 agenda](/2026-12
 ## Optech
 
 - [Binance Hack: Tracing the $6.4 Billion Theft to North Korea](https://www.chainalysis.com/blog/binance-exploit-latest-findings-and-response/)  
-  Chainalysis traces the October 29 theft of about $6.4B from Binance to North Korea's TraderTraitor group; about $2.8B had been frozen by November 3.
+  The attackers abused Binance's own wallet signing service to approve withdrawals outside the normal process, and on Ethereum used a newer feature (EIP-7702) to hand a hot wallet's control to their own contract, then emptied it in one transfer. About $2.85B has been frozen.
     - [Binance hackers used fake job interview in $6.3 billion attack](https://www.reuters.com/world/binance-says-hackers-used-fake-job-interview-compromise-computer-before-63-2026-11-03/)  
       A Binance engineer was interviewing for a fake job and did the take-home coding assignment, which had malware in it, on his Binance work laptop. From there the attackers reached a colleague's laptop with a saved deployment key and used it to drain the hot wallets.
 - [Mercado Bitcoin Hack: $10M in Stolen Funds Frozen by Chainalysis](https://www.chainalysis.com/blog/chainalysis-response-mercado-bitcoin/)  
-  Attackers drained an estimated $49M from Brazil's biggest exchange across 17 blockchains; Chainalysis and stablecoin issuers froze about $10M within hours.
+  The attacker got hold of credentials that could sign transactions and emptied hot wallets on at least 10 chains in about 25 minutes. Mercado hasn't said how the credentials were taken; Chainalysis and stablecoin issuers froze about $10M within hours.
 - [Some Polymarket user funds stolen by hackers; exchange referring matter to U.K. authorities](https://www.cnbc.com/2026/10/29/polymarket-reports-outage-on-international-exchange-halts-trading.html)  
-  A hacked third-party provider let attackers take at least $2.7M from Polymarket users; Polymarket refunded them.
+  Attackers compromised DebugBear, a website-monitoring script that Polymarket loaded on its site, and used it to slip in a wallet-draining script. About $2.7M was taken, and Polymarket refunded users.
 - [Second's Ark server loses 0.75 BTC to attackers](https://x.com/secondhq/status/2108065406665805992)  
-  An attacker exploited a bug in Second's Ark server and took 0.75 BTC of the company's own liquidity. Second says user funds were never at risk.
+  A flaw in Second's Ark boarding step let the attacker board and exit with only their own signature while spending the same coins over Lightning, taking 0.75 BTC of Second's own liquidity. Users' funds were never at risk.
 - [Security Incident Affecting BTCPay Server 2.4.1 and Earlier](https://blog.btcpayserver.org/btcpay-server-security-incident-2-4-1-and-earlier/)  
-  Hot wallets on BTCPay Server 2.4.1 and earlier were drained from November 1. Updating isn't enough: move to a fresh server and a new seed.
+  Attackers found a new way into servers still on 2.4.1 or older, using the bug patched in August that exposed LND credential files without a login. Updating isn't enough: move to a fresh server and a new seed.
 - [Electrum: malicious server can replace a just-broadcast tx and try to trick user into RBF-ing it](https://github.com/spesmilo/electrum/security/advisories/GHSA-6jp4-8v48-cc5v)  
   A malicious Electrum server could fake a stuck transaction so that fee-bumping it pays the attacker, and users lost funds. Fixed in Electrum 4.8.3.
 - [BitcoinJS security advisories](https://github.com/bitcoinjs/bitcoinjs-lib/security)  
   Six high-severity bugs in the widely used bitcoinjs-lib, including PSBT fee miscalculations. Check your version if you build on it.
 - [Ledger: response to the hardware implant attack](https://www.ledger.com/blog-response-hardware-implant-attack)  
-  A group put hidden recording hardware into genuine Ledgers sold through Southeast Asian resellers and drained buyers' wallets. Ledger says its chip and software weren't compromised.
+  Genuine Ledgers were opened and fitted with a hidden board that records the recovery phrase during setup and reportedly sends it out over a built-in cellular modem, then sold through Southeast Asian resellers. Ledger says its chip and software weren't compromised.
     - [Tampered and fake Ledger wallets, and where they were bought](https://karpeleslab.github.io/ledger_implant_osint/)  
       An open-source investigation into where the tampered and fake Ledgers were sold.
     - [Trezor: Our CryptoBilis investigation, what we found and what we've changed](https://trezor.io/blog/news/our-cryptobilis-investigation-what-we-found-and-what-weve-changed)  
-      Trezor found the same kind of implant in three Trezor Safe 5s from the same reseller, CryptoBilis, and cut its reseller network by about 80%. Buy direct from the maker.
+      Trezor found the same trick in three Trezor Safe 5s from the same reseller, CryptoBilis: an extra board listening on the link between the chip and the screen. Trezor cut its reseller network by about 80%. Buy direct from the maker.
 - [Coinkite Coldcard Postmortem](https://blog.coinkite.com/coldcard-postmortem-published/)  
-  Coinkite's account of the Coldcard seed-generation flaw behind the July thefts: about 236 customers affected, and seeds made with more than 50 dice rolls were safe. A firmware update doesn't fix a seed already made on the bad firmware.
+  Coinkite's account of the July Coldcard thefts: a firmware bug made seed generation fall back to a predictable random number source, so attackers could recreate keys offline. About 236 customers were hit, and seeds made with more than 50 dice rolls were safe.
     - [Naderi v. Coinkite Inc. et al (Ontario court)](https://courts.ontario.ca/portal/court/68f021c4-6a44-4735-9a76-5360b2e8af13/case/69d7faae-6bfd-4056-95be-f2c5cf5e5fe3)  
       A Coldcard owner's proposed class action in Ontario alleges Coinkite knew about the flaw in May 2025 and didn't warn customers. No class has been certified.
 - [eMudhra's private keys compromised, one of them was the number 4](https://www.theregister.com/security/2026/10/20/indian-certification-authority-emudhras-private-keys-compromised-one-of-them-was-the-number-4/5304312)  
-  Eight certificate-authority keys at eMudhra were so weak that one was literally the number 4, so anyone could forge trusted website certificates. Browsers have stopped trusting them.
+  A Python script in eMudhra's 2025 key ceremony threw away 47 of every 48 key bytes, leaving eight certificate-authority keys a single byte long, so anyone could forge trusted website certificates. Browsers have stopped trusting them.
     - [LND affected in eMudhra CA compromise](https://x.com/roasbeef/status/2113102398327529628)  
       roasbeef: the eMudhra compromise affects lnd, btcd, tapd and litd. Update or rebuild with the patched Go.
 - [Steal My Bitcoin honeypot](https://stealmybitcoin.com/)  
@@ -156,7 +156,7 @@ Short AI-generated summaries of each topic on the [Socratic 003 agenda](/2026-12
 ## Token Layer
 
 - [Liquid Network fully backed again after the exploit](https://www.theblock.co/news/ecosystems/2026-11-03-liquid-network-restores-full-bitcoin-backing-following-exploit-432387)  
-  The 4,000 BTC taken from Liquid in September is fully back, so L-BTC is again backed 1:1; peg-outs are partly restored.
+  In September a bug in how Elements cached range-proof checks let an attacker create about 4,000 BTC of unbacked L-BTC and redeem it. It has now all been returned, so L-BTC is backed 1:1 again; peg-outs are partly restored.
 
 ## Regulatory
 
