@@ -84,7 +84,7 @@ Short AI-generated summaries of each topic on the [Socratic 003 agenda](/2026-12
 - [Binance Hack: Tracing the $6.4 Billion Theft to North Korea](https://www.chainalysis.com/blog/binance-exploit-latest-findings-and-response/)  
   Chainalysis traces the October 29 theft of about $6.4B from Binance to North Korea's TraderTraitor group; about $2.8B had been frozen by November 3.
     - [Binance hackers used fake job interview in $6.3 billion attack](https://www.reuters.com/world/binance-says-hackers-used-fake-job-interview-compromise-computer-before-63-2026-11-03/)  
-      The way in was a fake job interview and a tampered coding tool on employees' computers, not a protocol bug.
+      The way in was a fake job interview: in the second round, a Binance employee was told to download a coding homework assignment that carried malware. Social engineering, not a protocol bug.
 - [Mercado Bitcoin Hack: $10M in Stolen Funds Frozen by Chainalysis](https://www.chainalysis.com/blog/chainalysis-response-mercado-bitcoin/)  
   Attackers drained an estimated $49M from Brazil's biggest exchange across 17 blockchains; Chainalysis and stablecoin issuers froze about $10M within hours.
 - [Some Polymarket user funds stolen by hackers; exchange referring matter to U.K. authorities](https://www.cnbc.com/2026/10/29/polymarket-reports-outage-on-international-exchange-halts-trading.html)  
