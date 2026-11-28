@@ -45,6 +45,12 @@ Follow [@BitDevsToronto](https://x.com/BitDevsToronto) on X.
 - [Quantum Landmines and Vulnerable Coin Auctions](https://groups.google.com/g/bitcoindev/c/ARMwWdWcz9A)
 - [A novel post-quantum approach: proof-of-decay for unmigrated dormant UTXOs](https://delvingbitcoin.org/t/a-novel-post-quantum-approach-proof-of-decay-cryptographic-half-life-for-unmigrated-dormant-utxos/2970)
 - [Notes from a Post-Quantum Workshop](https://lclhost.org/blog/quantum-workshop-2026/)
+- [A Deterministic Subexponential-time Algorithm for the Discrete Logarithm Problem](https://eprint.iacr.org/2026/3020)
+    - [A Fast Algorithm for Elliptic-Curve Discrete Logarithms (Kaarelson, proved in Lean 4)](https://github.com/Slait/fast-ecdlp)
+    - [Limits and Constants of OpenAI's Claimed ETH Refutation](https://arxiv.org/abs/2611.00517)
+- [Is AI going to break elliptic curve cryptography before quantum does?](https://x.com/drakefjustin/status/2107837081313505768)
+    - [Lindell's response](https://x.com/LindellYehuda/status/2107999859219587309)
+    - [Advancing the frontier of cryptanalysis](https://x.com/pushmeet/status/2118752095859794390)
 - [Tapleaf 0xc2: An overview of the Great Script Restoration (GSR)](https://groups.google.com/g/bitcoindev/c/wTUXHpzpV60)
 - [BIP draft: co-signer spending policies for emulating covenants](https://delvingbitcoin.org/t/bip-draft-co-signer-spending-policies/2955)
 - [Make Taproot annexes standard](https://github.com/bitcoin/bitcoin/pull/36466)
@@ -135,9 +141,6 @@ Follow [@BitDevsToronto](https://x.com/BitDevsToronto) on X.
 ## Miscellaneous
 
 - [Claude reveals ECDSA curve origins](https://www.anthropic.com/research/ecdsa-curve-origins)
-- [Is AI going to break elliptic curve cryptography before quantum does?](https://x.com/drakefjustin/status/2107837081313505768)
-    - [Lindell's response](https://x.com/LindellYehuda/status/2107999859219587309)
-    - [Advancing the frontier of cryptanalysis](https://x.com/pushmeet/status/2118752095859794390)
 - [She Was the DEA's Premier Crypto Detective. The Clues Led Straight to Her Own Family](https://www.wired.com/story/the-deas-premier-crypto-detective-clues-led-straight-to-her-own-family/)
 - [How a digital bank's collapse toppled Paraguay's president](https://www.reuters.com/business/finance/how-digital-banks-collapse-toppled-paraguays-president-2026-11-08/)
 - [OpenSats grants for Bitcoin development](https://opensats.org/blog/supporting-the-foundations-of-bitcoin-development)

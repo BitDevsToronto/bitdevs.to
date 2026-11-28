@@ -33,6 +33,18 @@ Short AI-generated summaries of each topic on the [Socratic 003 agenda](/2026-12
   An idea, not a BIP: after a migration deadline, quantum-exposed coins that haven't moved would slowly lose sats on a schedule, so an attacker never gets one big prize.
 - [Notes from a Post-Quantum Workshop](https://lclhost.org/blog/quantum-workshop-2026/)  
   Localhost's recap of a post-quantum workshop: hash-based signatures, SHRINCS, P2TRv2 vs P2MR output designs, and the risks of stateful schemes.
+- [A Deterministic Subexponential-time Algorithm for the Discrete Logarithm Problem](https://eprint.iacr.org/2026/3020)  
+  Claims a deterministic subexponential algorithm for discrete logs on prime-order elliptic curves over prime fields, the kind Bitcoin's secp256k1 is. It depends on a construction from OpenAI's unverified "ETH is false" preprint, and subexponential here is nowhere near practical.
+    - [A Fast Algorithm for Elliptic-Curve Discrete Logarithms (Kaarelson, proved in Lean 4)](https://github.com/Slait/fast-ecdlp)  
+      The earlier randomized version, fully proved in Lean 4. It beats Pollard's rho only for numbers astronomically larger than any real key, so the author says it doesn't affect any curve in use.
+    - [Limits and Constants of OpenAI's Claimed ETH Refutation](https://arxiv.org/abs/2611.00517)  
+      Works out the constants hidden in OpenAI's result: its speed-up never kicks in for any input that could ever be written down. The math can be right without being a practical attack.
+- [Is AI going to break elliptic curve cryptography before quantum does?](https://x.com/drakefjustin/status/2107837081313505768)  
+  Justin Drake suggests preparing a "bunker mode": moving coins to addresses with hidden public keys in case elliptic curve crypto breaks early.
+    - [Lindell's response](https://x.com/LindellYehuda/status/2107999859219587309)  
+      Yehuda Lindell calls it a bad take: there's no evidence the math behind elliptic curve crypto has been broken.
+    - [Advancing the frontier of cryptanalysis](https://x.com/pushmeet/status/2118752095859794390)  
+      Google DeepMind's AI agents found ways to make attacking old 1024-bit RSA cheaper. Bitcoin doesn't use RSA, but it's real progress in AI cryptanalysis.
 - [Tapleaf 0xc2: An overview of the Great Script Restoration (GSR)](https://groups.google.com/g/bitcoindev/c/wTUXHpzpV60)  
   Rusty and Julian's package of BIPs for a new Taproot leaf version that restores the opcodes disabled in 2010, adds a script cost budget and introspection, and would enable covenants. It's a proposal with no activation plan.
 - [BIP draft: co-signer spending policies for emulating covenants](https://delvingbitcoin.org/t/bip-draft-co-signer-spending-policies/2955)  
@@ -186,12 +198,6 @@ Short AI-generated summaries of each topic on the [Socratic 003 agenda](/2026-12
 
 - [Claude reveals ECDSA curve origins](https://www.anthropic.com/research/ecdsa-curve-origins)  
   Anthropic says Claude worked out how the NIST curve seeds were made (a clock-seeded random number generator), which makes a hidden backdoor less likely. Bitcoin uses secp256k1, so it isn't directly affected.
-- [Is AI going to break elliptic curve cryptography before quantum does?](https://x.com/drakefjustin/status/2107837081313505768)  
-  Justin Drake suggests preparing a "bunker mode": moving coins to addresses with hidden public keys in case elliptic curve crypto breaks early.
-    - [Lindell's response](https://x.com/LindellYehuda/status/2107999859219587309)  
-      Yehuda Lindell calls it a bad take: there's no evidence the math behind elliptic curve crypto has been broken.
-    - [Advancing the frontier of cryptanalysis](https://x.com/pushmeet/status/2118752095859794390)  
-      Google DeepMind's AI agents found ways to make attacking old 1024-bit RSA cheaper. Bitcoin doesn't use RSA, but it's real progress in AI cryptanalysis.
 - [She Was the DEA's Premier Crypto Detective. The Clues Led Straight to Her Own Family](https://www.wired.com/story/the-deas-premier-crypto-detective-clues-led-straight-to-her-own-family/)  
   Wired's long read on the DEA agent who led early crypto and darknet cases, and how a mentor's corruption tangled her work.
 - [How a digital bank's collapse toppled Paraguay's president](https://www.reuters.com/business/finance/how-digital-banks-collapse-toppled-paraguays-president-2026-11-08/)  
