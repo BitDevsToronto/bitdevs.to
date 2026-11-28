@@ -18,7 +18,11 @@ A special thank you to our sponsors [Bitcoin Bay](https://bitcoinbay.ca) for
 providing the venue and [Lygos Finance](https://lygos.finance) for funding the
 website domain.
 
-{% include mc.html names="James, Lizzie, Tony" %}
+Follow BitDevs Toronto on:
+
+- [Twitter](https://x.com/BitDevsToronto)
+
+{% include mc.html names="James, Lizzie, Tony" x="BillyHongBeats, Lizzie21, TonyCai_" %}
 
 ## Chain Weather Report
 

@@ -16,6 +16,13 @@ Doors open at TODO, discussion starts at TODO. Venue: TODO.
 This event runs under the Chatham House rule. Nothing is recorded and we do
 not photograph attendees.
 
+Follow BitDevs Toronto on:
+
+- [Twitter](https://x.com/BitDevsToronto)
+
+<!--- MCs: names in order, then X handles in the same order (leave a handle blank to skip the link) --->
+{% include mc.html names="TODO" x="" %}
+
 ## Optech
 
 The agenda comes from the [Bitcoin Optech](https://bitcoinops.org/en/newsletters/)
