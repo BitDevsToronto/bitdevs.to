@@ -14,6 +14,8 @@ Please join us for our next Socratic Seminar.
 
 Broadcast your topic proposals to our local node: bitdevstoronto@gmail.com
 
+[Topics with short AI-generated summaries](/2026-12-toronto-socratic-03-summaries)
+
 A special thank you to our sponsors [Bitcoin Bay](https://bitcoinbay.ca) for
 providing the venue and [Lygos Finance](https://lygos.finance) for funding the
 website domain.
