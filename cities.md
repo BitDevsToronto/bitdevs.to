@@ -73,6 +73,7 @@ We further encourage you to start your own, beginning either by forking
 - [Mauritius](https://bitdevsmauritius.org/)
 - [Melbourne](https://melb.bitdevs.com.au/)
 - [Mexico City](https://cdmxbitdevs.org)
+- [Panama City](https://bitdevspanama.org/)
 - [Paris](https://twitter.com/bitdevsfr)
 - [Perth](https://github.com/PerthBitDevs/PerthBitDevs)
 - [Porto Alegre](https://poabitdevs.org/)
