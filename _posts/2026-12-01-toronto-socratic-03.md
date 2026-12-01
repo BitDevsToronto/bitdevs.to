@@ -141,9 +141,11 @@ Follow [@BitDevsToronto](https://x.com/BitDevsToronto) on X.
 ## Miscellaneous
 
 - [Claude reveals ECDSA curve origins](https://www.anthropic.com/research/ecdsa-curve-origins)
+- [Ottawa detects a suspected AI-assisted cyberattack on federal networks](https://www.cbc.ca/news/canada/livestory/cyberattack-canadian-federal-government-black-october-ai-assisted-9.7442930)
 - [She Was the DEA's Premier Crypto Detective. The Clues Led Straight to Her Own Family](https://www.wired.com/story/the-deas-premier-crypto-detective-clues-led-straight-to-her-own-family/)
 - [How a digital bank's collapse toppled Paraguay's president](https://www.reuters.com/business/finance/how-digital-banks-collapse-toppled-paraguays-president-2026-11-08/)
 - [OpenSats grants for Bitcoin development](https://opensats.org/blog/supporting-the-foundations-of-bitcoin-development)
+- [BOSS Challenge 2027: Chaincode's free six-week program for new Bitcoin open-source devs (apply by Dec 31)](https://bosschallenge.xyz/)
 - [NDS-Signer: SeedSigner on a Nintendo DSi](https://github.com/ndssigner/nds-signer)
 - [A .bitcoin top-level domain](https://x.com/wiz/status/2108002376372347249)
 - [Bitcoin poker on MutinyNet](https://x.com/robin_linus/status/2108255571149480071)

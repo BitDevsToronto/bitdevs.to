@@ -198,12 +198,16 @@ Short AI-generated summaries of each topic on the [Socratic 003 agenda](/2026-12
 
 - [Claude reveals ECDSA curve origins](https://www.anthropic.com/research/ecdsa-curve-origins)  
   Anthropic says Claude worked out how the NIST curve seeds were made (a clock-seeded random number generator), which makes a hidden backdoor less likely. Bitcoin uses secp256k1, so it isn't directly affected.
+- [Ottawa detects a suspected AI-assisted cyberattack on federal networks](https://www.cbc.ca/news/canada/livestory/cyberattack-canadian-federal-government-black-october-ai-assisted-9.7442930)  
+  On Nov 30 the federal government said hackers apparently using AI tools got into its networks in recent weeks; some public sites may go offline for patching. PM Carney says some data was compromised. Attackers and departments not yet named.
 - [She Was the DEA's Premier Crypto Detective. The Clues Led Straight to Her Own Family](https://www.wired.com/story/the-deas-premier-crypto-detective-clues-led-straight-to-her-own-family/)  
   Wired's long read on the DEA agent who led early crypto and darknet cases, and how a mentor's corruption tangled her work.
 - [How a digital bank's collapse toppled Paraguay's president](https://www.reuters.com/business/finance/how-digital-banks-collapse-toppled-paraguays-president-2026-11-08/)  
   Paraguay seized the digital bank Ueno, freezing accounts for about 3 million people, and the scandal around the president's ties to it led to an impeachment push.
 - [OpenSats grants for Bitcoin development](https://opensats.org/blog/supporting-the-foundations-of-bitcoin-development)  
   OpenSats funds five Bitcoin Core contributors working on reproducible builds, libbitcoinkernel, the wallet and the CLI.
+- [BOSS Challenge 2027: Chaincode's free six-week program for new Bitcoin open-source devs (apply by Dec 31)](https://bosschallenge.xyz/)  
+  Chaincode Labs' free, online, self-paced program (Jan 11 to Feb 19, 2027, about 10 hours a week) of technical challenges for developers new to Bitcoin open source. Applications Dec 1 to 31.
 - [NDS-Signer: SeedSigner on a Nintendo DSi](https://github.com/ndssigner/nds-signer)  
   An experimental air-gapped PSBT signer that runs SeedSigner's code on a Nintendo DSi. Unaudited; test networks or small amounts only.
 - [A .bitcoin top-level domain](https://x.com/wiz/status/2108002376372347249)  
