@@ -33,6 +33,8 @@ Short AI-generated summaries of each topic on the [Socratic 003 agenda](/2026-12
   An idea, not a BIP: after a migration deadline, quantum-exposed coins that haven't moved would slowly lose sats on a schedule, so an attacker never gets one big prize.
 - [Notes from a Post-Quantum Workshop](https://lclhost.org/blog/quantum-workshop-2026/)  
   Localhost's recap of a post-quantum workshop: hash-based signatures, SHRINCS, P2TRv2 vs P2MR output designs, and the risks of stateful schemes.
+- [Anthropic: Claude finds a theoretical quantum attack on the lattice math behind ML-KEM and ML-DSA](https://x.com/AnthropicAI/status/2127538548119339339)  
+  On Nov 30 Anthropic released four papers with Lean 4 proofs: unreleased Claude models found a quantum algorithm for module-lattice problems, the math under ML-KEM and ML-DSA (the scheme in the bc1z draft above). Reviewing cryptographers call its cost "galactic" at real key sizes, so no practical threat, but it lowers long-term confidence in structured lattices.
 - [A Deterministic Subexponential-time Algorithm for the Discrete Logarithm Problem](https://eprint.iacr.org/2026/3020)  
   Claims a deterministic subexponential algorithm for discrete logs on prime-order elliptic curves over prime fields, the kind Bitcoin's secp256k1 is. It depends on a construction from OpenAI's unverified "ETH is false" preprint, and subexponential here is nowhere near practical.
     - [A Fast Algorithm for Elliptic-Curve Discrete Logarithms (Kaarelson, proved in Lean 4)](https://github.com/Slait/fast-ecdlp)  

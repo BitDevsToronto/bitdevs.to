@@ -45,6 +45,7 @@ Follow [@BitDevsToronto](https://x.com/BitDevsToronto) on X.
 - [Quantum Landmines and Vulnerable Coin Auctions](https://groups.google.com/g/bitcoindev/c/ARMwWdWcz9A)
 - [A novel post-quantum approach: proof-of-decay for unmigrated dormant UTXOs](https://delvingbitcoin.org/t/a-novel-post-quantum-approach-proof-of-decay-cryptographic-half-life-for-unmigrated-dormant-utxos/2970)
 - [Notes from a Post-Quantum Workshop](https://lclhost.org/blog/quantum-workshop-2026/)
+- [Anthropic: Claude finds a theoretical quantum attack on the lattice math behind ML-KEM and ML-DSA](https://x.com/AnthropicAI/status/2127538548119339339)
 - [A Deterministic Subexponential-time Algorithm for the Discrete Logarithm Problem](https://eprint.iacr.org/2026/3020)
     - [A Fast Algorithm for Elliptic-Curve Discrete Logarithms (Kaarelson, proved in Lean 4)](https://github.com/Slait/fast-ecdlp)
     - [Limits and Constants of OpenAI's Claimed ETH Refutation](https://arxiv.org/abs/2611.00517)
