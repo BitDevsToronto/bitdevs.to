@@ -176,6 +176,8 @@ Short AI-generated summaries of each topic on the [Socratic 003 agenda](/2026-12
   Ottawa dropped its promised national crypto ATM ban; the new bill leaves the decision to provinces and territories.
 - [Stop CARF: Bitcoin Well's campaign against crypto reporting in Bill C-31](https://stopcarf.ca/)  
   Bitcoin Well's campaign against CARF in Bill C-31, which would have exchanges and ATMs report every customer's identity and activity to the CRA every year from 2027.
+    - [Ottawa detects a suspected AI-assisted cyberattack on federal networks](https://www.cbc.ca/news/canada/livestory/cyberattack-canadian-federal-government-black-october-ai-assisted-9.7442930)  
+      On Nov 30 the federal government said hackers apparently using AI tools got into its networks in recent weeks; some public sites may go offline for patching. PM Carney says some data was compromised. Attackers and departments not yet named.
 - [France Proposes to Build Registry of All Cryptocurrency Users](https://www.therage.co/france-proposes-to-build-registry-of-all-cryptocurrency-users/)  
   A French parliamentary report proposes making people declare self-custody wallets over €5,000 and building a registry linking wallets to names. It's a proposal, not law.
 
@@ -198,8 +200,6 @@ Short AI-generated summaries of each topic on the [Socratic 003 agenda](/2026-12
 
 - [Claude reveals ECDSA curve origins](https://www.anthropic.com/research/ecdsa-curve-origins)  
   Anthropic says Claude worked out how the NIST curve seeds were made (a clock-seeded random number generator), which makes a hidden backdoor less likely. Bitcoin uses secp256k1, so it isn't directly affected.
-- [Ottawa detects a suspected AI-assisted cyberattack on federal networks](https://www.cbc.ca/news/canada/livestory/cyberattack-canadian-federal-government-black-october-ai-assisted-9.7442930)  
-  On Nov 30 the federal government said hackers apparently using AI tools got into its networks in recent weeks; some public sites may go offline for patching. PM Carney says some data was compromised. Attackers and departments not yet named.
 - [She Was the DEA's Premier Crypto Detective. The Clues Led Straight to Her Own Family](https://www.wired.com/story/the-deas-premier-crypto-detective-clues-led-straight-to-her-own-family/)  
   Wired's long read on the DEA agent who led early crypto and darknet cases, and how a mentor's corruption tangled her work.
 - [How a digital bank's collapse toppled Paraguay's president](https://www.reuters.com/business/finance/how-digital-banks-collapse-toppled-paraguays-president-2026-11-08/)  

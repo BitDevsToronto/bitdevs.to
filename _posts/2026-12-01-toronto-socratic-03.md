@@ -127,6 +127,7 @@ Follow [@BitDevsToronto](https://x.com/BitDevsToronto) on X.
 
 - [Ottawa backtracks on crypto ATM ban. Did the lobbyists win?](https://theijf.org/article/federal-backtrack-crypto-atm-ban)
 - [Stop CARF: Bitcoin Well's campaign against crypto reporting in Bill C-31](https://stopcarf.ca/)
+    - [Ottawa detects a suspected AI-assisted cyberattack on federal networks](https://www.cbc.ca/news/canada/livestory/cyberattack-canadian-federal-government-black-october-ai-assisted-9.7442930)
 - [France Proposes to Build Registry of All Cryptocurrency Users](https://www.therage.co/france-proposes-to-build-registry-of-all-cryptocurrency-users/)
 
 ## New Releases
@@ -141,7 +142,6 @@ Follow [@BitDevsToronto](https://x.com/BitDevsToronto) on X.
 ## Miscellaneous
 
 - [Claude reveals ECDSA curve origins](https://www.anthropic.com/research/ecdsa-curve-origins)
-- [Ottawa detects a suspected AI-assisted cyberattack on federal networks](https://www.cbc.ca/news/canada/livestory/cyberattack-canadian-federal-government-black-october-ai-assisted-9.7442930)
 - [She Was the DEA's Premier Crypto Detective. The Clues Led Straight to Her Own Family](https://www.wired.com/story/the-deas-premier-crypto-detective-clues-led-straight-to-her-own-family/)
 - [How a digital bank's collapse toppled Paraguay's president](https://www.reuters.com/business/finance/how-digital-banks-collapse-toppled-paraguays-president-2026-11-08/)
 - [OpenSats grants for Bitcoin development](https://opensats.org/blog/supporting-the-foundations-of-bitcoin-development)
